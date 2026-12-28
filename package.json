@@ -1,0 +1,14 @@
+{
+  "name": "finns-lawns-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node preview.mjs",
+    "start": "node preview.mjs",
+    "check": "node --check preview.mjs"
+  }
+}
