@@ -1,0 +1,14 @@
+{
+  "name": "Finn's Lawns website",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Finn's Lawns preview",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "node --version && npm --version"
+}
