@@ -10,6 +10,5 @@
       "onAutoForward": "openBrowser"
     }
   },
-  "postCreateCommand": "node --version && npm --version",
-  "postStartCommand": "npm run dev > /tmp/finns-lawns-preview.log 2>&1 &"
+  "postCreateCommand": "node --version && npm --version"
 }
